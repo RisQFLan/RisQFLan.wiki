@@ -1,4 +1,4 @@
-RisQFLan is a multi-platform application. It currently runs on Linux and Mac machines.
+RisQFLan is a multi-platform application which runs on Linux and Mac machines.
 
 # Installation
 RisQFLan does not require any installation process, apart from a working installation of **Java 8**:
