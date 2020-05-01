@@ -1,5 +1,5 @@
 # RisQFLan
-_A Software Engineering Approach to Quantitative Security Risk Modeling and Analysis using QFLan_
+_RisQFLan: A Software Engineering Approach to Quantitative Security Risk Modeling and Analysis using QFLan_
 
 <img class=" aligncenter" src="https://github.com/risqflan/RisQFLan/raw/master/logo.png" alt="RisQFLan" width="400"/>
 
