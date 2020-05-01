@@ -1,7 +1,7 @@
 # RisQFLan
 _A Software Engineering Approach to Quantitative Security Risk Modeling and Analysis using QFLan_
 
-<img class=" aligncenter" src="https://github.com/risqflan/RisQFLan/raw/master/logo.png" alt="RisQFLan" width="400" />
+<img class=" aligncenter" src="https://github.com/risqflan/RisQFLan/raw/master/logo.png" alt="RisQFLan" width="400"/>
 
 ## From Software Engineering to Security
 _RisQFLan_ is a software tool for the modeling and analysis of threat and risk scenarios. The tool supports a generalization of Attack-Defense trees enriched with attackers behaviour and quantitative constraints.
