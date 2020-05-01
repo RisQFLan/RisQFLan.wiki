@@ -1,0 +1,17 @@
+RisQFLan is a multi-platform application. It currently runs on Linux and Mac machines.
+
+# Installation
+RisQFLan does not require any installation process, apart from a working installation of **Java 8**:
+* Install Java 8 from [here](https://java.com/en/download/)
+* Download and deccompress the correct version of RisQFLan:
+  * RisQFLan for [MAC OSX machines](https://drive.google.com/uc?id=1Q1bRwxOqbTqbtXbwQWHC0o9FxjTsnWlF&export=download)
+  * RisQFLan for [Ubuntu machines running Java 64 bit](https://drive.google.com/uc?id=1rRrfpr4n3pscSDaZxdxuoO6Y6sF1rX5D&export=download)
+
+
+# First run
+* **Fully decompress** the downloaded archive (e.g., Mac users should extract the app within the .dmg file in some appropriate folder)
+* **Run** the executable contained in the extracted folder
+* RisQFLan will propose a default workspace (i.e., a folder where all the created files will be stored). We suggest to do not use the default suggested folder, but rather to select one which does not require any privileges to be accessed.
+* At first run users will be required to perform a simple extra installation step
+  * Download the required jar file by clicking on "multivestaRisQFLan.jar"
+  * Tell RisQFLan where to find the downloaded jar file by locating it via the "Browse" button
