@@ -1,0 +1,8 @@
+RisQFLan is an open source project. You can download its complete source code from this repository (follow the above link [Code](https://github.com/risqflan/RisQFLan)).
+
+In order to build the code it is necessary to:
+* Download Eclipse SDK 4.7.1a available [here](http://download.eclipse.org/eclipse/downloads/drops4/R-4.7.1a-201710090410/)
+* Install in Eclipse the [XTEXT plug-in](https://www.eclipse.org/Xtext/download.html)
+* Import in Eclipse all projects in the source code:
+  * Right-click on Eclipse's Project Explorer, and select Import. Choose Existing Projects into Workspace and click Next.
+  * Click Browse... and locate the root folder of the source code. Tick Copy projects into workspace and hit Finish.
