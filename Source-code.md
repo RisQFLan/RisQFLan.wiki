@@ -6,3 +6,9 @@ In order to build the code it is necessary to:
 * Import in Eclipse all projects in the source code:
   * Right-click on Eclipse's Project Explorer, and select Import. Choose Existing Projects into Workspace and click Next.
   * Click Browse... and locate the root folder of the source code. Tick Copy projects into workspace and hit Finish.
+
+---
+# Note
+A simpler build can be obtained by ignoring the projects containing _platform_ or _feature_ in their name. 
+* These are necessary only to export a ready to use product (i.e., a stand-alone version of the tool). 
+* The tool can be run locally as an Eclipse configuration without all such projects.
