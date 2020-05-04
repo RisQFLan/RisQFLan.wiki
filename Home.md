@@ -20,7 +20,7 @@ This enables efficient quantitative analyses, including questions like:
 
 ## Modern GUI
 The tool comes with a modern integrated development environment built using [XTEXT](https://eclipse.org/Xtext/) technology, featuring high-level model and property specification languages.
-<p style="text-align: justify;"><img class="aligncenter" src="https://raw.githubusercontent.com/risqflan/RisQFLan/master/RisQFLanScreenshot.png" alt="RisQFLan" /></p>
+<p style="text-align: justify;"><img class="aligncenter" src="https://raw.githubusercontent.com/risqflan/RisQFLan/master/RisQFLan_Screenshot.png" alt="RisQFLan" /></p>
 
 # Download and Installation
 _RisQFLan_ is a multi-platform application based on the [Eclipse](http://www.eclipse.org/) framework. It currently runs on Linux and Mac machines.
