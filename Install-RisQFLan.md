@@ -19,7 +19,7 @@ RisQFLan does not require any installation process, apart from a working install
 # Notes for Ubuntu users
 In order to install Oracle Java 8:
 1. Go [here](https://www.oracle.com/java/technologies/javase-jdk8-downloads.html) and click on download
-2. Select and download the tar.gz file for 64 bits architecture
+2. Select Linux x64 Compressed Archive
 3. Decompress the archive. The decompressed archive will contain the java executable in a folder jre/bin
 4. Create a soft link from such executable the /usr/bin/java: 
    * ln -s /path_to_folder_jre/bin/java /usr/bin/java
