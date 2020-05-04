@@ -1,4 +1,4 @@
-RisQFLan is an open source software project. You can download its complete source code from this repository (follow the above link [Code](https://github.com/risqflan/RisQFLan)).
+RisQFLan is an open source software project. You can download its complete source code from this repository (follow the above link [Code](https://github.com/risqflan/RisQFLan), and navigate to folder RisQFLan).
 
 In order to build the code it is necessary to:
 * Download Eclipse SDK 4.7.1a available [here](http://download.eclipse.org/eclipse/downloads/drops4/R-4.7.1a-201710090410/)
