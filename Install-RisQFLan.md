@@ -1,7 +1,7 @@
 RisQFLan is a multi-platform application which runs on Linux and Mac machines.
 
 # Installation
-RisQFLan does not require any installation process, apart from a working installation of **Oracle Java 8**:
+RisQFLan does not require any installation process, apart from a working installation of **Oracle Java JDK 8**:
 * Install Java 8 from [here](https://www.oracle.com/java/technologies/javase-jdk8-downloads.html)
 * Download and deccompress the correct version of RisQFLan:
   * RisQFLan for [MAC OSX machines](https://drive.google.com/uc?id=1Q1bRwxOqbTqbtXbwQWHC0o9FxjTsnWlF&export=download)
