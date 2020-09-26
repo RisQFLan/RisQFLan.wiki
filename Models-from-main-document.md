@@ -1,8 +1,8 @@
 This page provides additional material for the following document:
-* [A Software Engineering Approach to Quantitative Security Risk Modeling and Analysis using QFLan](https://github.com/RisQFLan/RisQFLan/raw/master/supplementaryMaterial/ASE2020/draft.pdf)
+* [Quantitative Security Risk Modeling and Analysisusing QFLan](https://github.com/RisQFLan/RisQFLan/raw/master/supplementaryMaterial/CSF2021/draft.pdf)
 
 For reproducibility, we provide a RisQFLan project containing all models and experiments described in the draft.
-* Download the archive from [here](https://github.com/RisQFLan/RisQFLan/raw/master/supplementaryMaterial/ASE2020/modelsDraft.zip) 
+* Download the archive from [here](https://github.com/RisQFLan/RisQFLan/raw/master/supplementaryMaterial/CSF2021/modelsDraft.zip) 
 * Decompress the archive
 * Import the project in RisQFLan: 
   * Open RisQFlan. From the top menu bar click on _File_, and select _Import_
