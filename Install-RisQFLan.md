@@ -42,6 +42,6 @@ Upon downloading RisQFLan you might get error
 >__RisQFLan is damaged and can't be opened__
 
 This is an issue of Mac OS. You can easily solve it by executing the following in a terminal:
-> xattr -cr /Applications/RisQFLan.app
-You might have to replace RisQFLan's full path if different
+`xattr -cr /Applications/RisQFLan.app`
+- You might have to replace RisQFLan's full path if different
 - This is explained in this [youtube video](https://www.youtube.com/watch?v=6fqzb4qpgcs).
