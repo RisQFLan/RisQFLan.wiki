@@ -6,6 +6,9 @@ RisQFLan does not require any installation process, apart for a working installa
 - RisQFLan supports both Oracle JDK and OpenJDK. It has been tested on
   - Oracle JDK: Mac Os Big Sur, Mac Os Catalina (previous versions of the tool)
   - OpenJDK: Ubuntu 20.10
+    - Notes for Ubuntu users
+      - The correct version of Java can be installed by running the following commands in a terminal:
+      - sudo apt install openjdk-11-jre-headless
 
 # Download RisQFLan
 Download and decompress the correct version of RisQFLan:
@@ -34,7 +37,7 @@ Note:
 1. This should be given in two lines, without preceding spaces. If you write '-vm path' in the same line, or if you have spaces before -vm, the option might be ignored
 2. The above path is given for a given ubuntu installation. Check if it is correct for your machine.
 
-## Note to Mac OSX users
+## Mac OSX specific issues
 Upon downloading RisQFLan you might get error
        __RisQFLan is damaged and can't be opened__
 
@@ -42,7 +45,3 @@ This is an issue of Mac OS. You can easily solve it by executing the following i
 xattr -cr /Applications/RisQFLan.app
 You might have to replace RisQFLan's full path if different
 This is explained in this [youtube video](https://www.youtube.com/watch?v=6fqzb4qpgcs).
-
-# Notes for Ubuntu users
-The correct version of Java can be installed by running the following commands in a terminal:
-- sudo apt install openjdk-11-jre-headless
