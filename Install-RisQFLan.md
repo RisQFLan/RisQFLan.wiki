@@ -20,10 +20,27 @@ RisQFLan does not require any installation process, apart from a working install
   * Download the required jar file by clicking on [multivestaRisQFLan.jar](https://drive.google.com/u/0/uc?id=1tbQmmzCkltHrWimUbhfj17qlESnSUGxI&export=download)
   * Tell RisQFLan where to find the downloaded jar file by locating it via the "Browse" button
 
+# Troubleshooting
+
+## In case of problems at startup due to missing/wrong JVM
+If you have multiple versions of Java installed in your machine, you might experience startup problems. In this case, you should tell RisQFLan  which version to use.
+Open RisQFLan.ini and add
+-vm
+/usr/lib/jvm/java-11-openjdk-amd64/bin/java
+
+Note:
+1. This should be given in two lines, without preceding spaces. If you write '-vm path' in the same line, or if you have spaces before -vm, the option might be ignored
+2. The above path is given for a given ubuntu installation. Check if it is correct for your machine.
+
+## Note to Mac OSX users
+Upon downloading RisQFLan you might get error
+       __RisQFLan is damaged and can't be opened__
+
+This is an issue of Mac OS. You can easily solve it by executing the following in a terminal:
+xattr -cr /Applications/RisQFLan.app
+You might have to replace RisQFLan's full path if different
+This is explained in this [youtube video](https://www.youtube.com/watch?v=6fqzb4qpgcs).
+
 # Notes for Ubuntu users
-You should install **Oracle Java JDK 8**:
-1. Go [here](https://www.oracle.com/java/technologies/javase-jdk8-downloads.html)
-2. Select and download Linux x64 Compressed Archive
-3. Decompress the archive. The decompressed archive will contain the executable java in a folder like 'jre/bin'
-4. Create a soft link from such executable to /usr/bin/java: 
-   * ln -s /path_to_folder_jre/bin/java /usr/bin/java
+The correct version of Java can be installed by running the following commands in a terminal:
+- sudo apt install openjdk-11-jre-headless
