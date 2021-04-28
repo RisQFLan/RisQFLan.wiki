@@ -11,7 +11,7 @@ RisQFLan is a porting to the security domain of [QFLan](https://github.com/qflan
 The tool offers an easy-to-use rule-based probabilistic language to specify attack models with probabilistic behaviour. Quantitative constraints can be used to restrict the class of admissible attacks.
 
 RisQFLan allows for two types of quantitative analysis:
-* **Statistical Analysis** through an integration with the distributed **statistical model checker** [MultiVeStA](http://sysma.imtlucca.it/tools/multivesta/)
+* **Statistical Analysis** through an integration with the distributed **statistical model checker** [MultiVeStA](https://github.com/andrea-vandin/MultiVeStA/wiki)
 * **Exact analysis** through a tool-chaining with the **probabilistic model checkers** [PRISM](http://www.prismmodelchecker.org/) and [STORM](http://www.stormchecker.org/index.html). RisQFLan exports the state-space of a model, if finite, in the form of a discrete-time Markov chain in a format supported by both tools.
 
 This enables efficient quantitative analyses, including questions like:
@@ -25,7 +25,7 @@ The tool comes with a modern integrated development environment built using [XT
 # Download and Installation
 _RisQFLan_ is a multi-platform application based on the [Eclipse](http://www.eclipse.org/) framework. It currently runs on Linux and Mac machines.
 
-_RisQFLan_ does not require any installation process, apart from a working installation of Java 8.
+_RisQFLan_ does not require any installation process, apart from a working installation of Java 11.
 * For more information, visit the corresponding page on the menu on the right.
 
 The complete source code of RisQFLan is available in this public repository.
