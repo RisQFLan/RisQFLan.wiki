@@ -6,9 +6,8 @@ RisQFLan does not require any installation process, apart for a working installa
 - RisQFLan supports both Oracle JDK and OpenJDK. It has been tested on
   - Oracle JDK: Mac Os Big Sur, Mac Os Catalina (previous versions of the tool)
   - OpenJDK: Ubuntu 20.10
-    - Notes for Ubuntu users
-      - The correct version of Java can be installed by running the following commands in a terminal:
-      - sudo apt install openjdk-11-jre-headless
+    - The correct version of Java can be installed on ubuntu running in a terminal:
+    - `sudo apt install openjdk-11-jre-headless`
 
 # Download RisQFLan
 Download and decompress the correct version of RisQFLan:
