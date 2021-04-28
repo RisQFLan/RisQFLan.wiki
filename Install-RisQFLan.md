@@ -29,11 +29,9 @@ Download and decompress the correct version of RisQFLan:
 
 ## In case of problems at startup due to missing/wrong JVM
 If you have multiple versions of Java installed in your machine, you might experience startup problems. In this case, you should tell RisQFLan  which version to use.
-Open RisQFLan.ini and add
--vm
-/usr/lib/jvm/java-11-openjdk-amd64/bin/java
-
-Note:
+Open RisQFLan.ini and add<br/>
+`  -vm`<br/>
+`  /usr/lib/jvm/java-11-openjdk-amd64/bin/java`<br/>
 1. This should be given in two lines, without preceding spaces. If you write '-vm path' in the same line, or if you have spaces before -vm, the option might be ignored
 2. The above path is given for a given ubuntu installation. Check if it is correct for your machine.
 
