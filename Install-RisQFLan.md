@@ -7,7 +7,7 @@ RisQFLan does not require any installation process, apart for a working installa
   - Oracle JDK: Mac Os Big Sur, Mac Os Catalina (previous versions of the tool)
   - OpenJDK: Ubuntu 20.10
 
-#Download RisQFLan
+# Download RisQFLan
 Download and decompress the correct version of RisQFLan:
   * RisQFLan for [MAC OSX machines](https://drive.google.com/u/2/uc?id=1H6PwcN2cn9MwGT4vRZh3ByW3vVgoIKSv&export=download)
   * RisQFLan for [Ubuntu machines running Java 64 bit](https://drive.google.com/uc?id=1fEzQhk6WSvMKHBfzvj10ivn11Wk1kkCn&export=download)
@@ -17,9 +17,9 @@ Download and decompress the correct version of RisQFLan:
 # First run
 * **Fully decompress** the downloaded archive (e.g., Mac users should extract the app within the .dmg file in some appropriate folder)
 * **Run** the executable contained in the extracted folder
-* RisQFLan will propose a default workspace (i.e., a folder where all the created files will be stored). We suggest to do not use the default suggested folder, but rather to select one which does not require any privileges to be accessed.
+* RisQFLan will propose a default workspace (i.e., a folder where all the created files will be stored). We suggest to do not use the default suggested folder, but rather selecting one which does not require any privileges to be accessed.
 * At first run users will be required to perform a simple extra installation step
-  * Download the required jar file by clicking on [multivestaRisQFLan.jar](https://drive.google.com/u/0/uc?id=1tbQmmzCkltHrWimUbhfj17qlESnSUGxI&export=download)
+  * Download the required jar file by clicking on [multivestaRisQFLan.jar](https://drive.google.com/u/2/uc?id=11N3vKECvp8KlWABgOC9ARSXGFraNcPsX&export=download)
   * Tell RisQFLan where to find the downloaded jar file by locating it via the "Browse" button
 
 # Troubleshooting
