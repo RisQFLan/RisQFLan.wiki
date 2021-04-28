@@ -1,12 +1,14 @@
-RisQFLan is a multi-platform application which runs on Linux and Mac machines.
+RisQFLan is a multi-platform application that runs on Linux and Mac machines.
 
 # Installation
-RisQFLan does not require any installation process, apart from a working installation of **Java 11**, the latest LTS version, available [here](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
+RisQFLan does not require any installation process, apart for a working installation of **Java 11**, the latest LTS version, 
+- [Download Java 11 here](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
 - RisQFLan supports both Oracle JDK and OpenJDK. It has been tested on
   - Oracle JDK: Mac Os Big Sur, Mac Os Catalina (previous versions of the tool)
   - OpenJDK: Ubuntu 20.10
 
-* Download and decompress the correct version of RisQFLan:
+#Download RisQFLan
+Download and decompress the correct version of RisQFLan:
   * RisQFLan for [MAC OSX machines](https://drive.google.com/u/2/uc?id=1H6PwcN2cn9MwGT4vRZh3ByW3vVgoIKSv&export=download)
   * RisQFLan for [Ubuntu machines running Java 64 bit](https://drive.google.com/uc?id=1fEzQhk6WSvMKHBfzvj10ivn11Wk1kkCn&export=download)
 
