@@ -9,7 +9,7 @@ For reproducibility, we provide a RisQFLan project containing all models and ex
   * Choose _General_, select _Existing Projects into Workspace_ and click _Next
   * Click _Browse..._ and locate the folder obtained decompressing the archive. Tick _Copy projects into workspace_ and then hit _Finish_
 * Analyze a model
-  * Open the RisQFLan model of interest from RisQFlan's project explorer, and click the black button with a white 'm' to run the analysis specified in it.
+  * Open the RisQFLan model of interest from RisQFlan's project explorer, and click the black button with a white 'm' ![https://github.com/RisQFLan/RisQFLan/blob/master/m.jpg](https://github.com/RisQFLan/RisQFLan/blob/master/m.jpg) to run the analysis specified in it.
   * This includes
     - Statistical Model Checking with [MultiVeStA](https://github.com/andrea-vandin/MultiVeStA/wiki) 
     - Probabilistic Model Checking by exporting the explicit underlying state-space (DTMC) for [PRISM](https://www.prismmodelchecker.org/) or [STORM](https://www.stormchecker.org/)
