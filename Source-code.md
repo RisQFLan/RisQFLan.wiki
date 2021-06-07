@@ -12,3 +12,6 @@ In order to build the code it is necessary to:
 A simpler build can be obtained by ignoring the projects containing _platform_ or _feature_ in their name. 
 * These are necessary only to export a ready to use product (i.e., a stand-alone version of the tool). 
 * The tool can be run locally as an Eclipse configuration without all such projects.
+
+# Note 2
+__We intend the code to be provided for illustration purposes. An interested user should download the RisQFLan distributions provided in the [Install RisQFLan](https://github.com/RisQFLan/RisQFLan/wiki/Install-RisQFLan) page of this wiki.__
