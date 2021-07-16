@@ -1,4 +1,4 @@
-This page provides additional material for the following document:
+This page provides additional material for the following paper, recently published at [Computers & Security](https://www.sciencedirect.com/science/article/pii/S0167404821002054):
 * [Quantitative Security Risk Modeling and Analysis with RisQFLan](https://github.com/RisQFLan/RisQFLan/blob/master/supplementaryMaterial/COSE/cose.pdf)
 
 For reproducibility, we provide a RisQFLan project containing all models and experiments described in the draft.
