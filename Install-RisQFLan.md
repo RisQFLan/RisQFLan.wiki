@@ -1,4 +1,4 @@
-RisQFLan is a multi-platform application that runs on Linux and Mac machines.
+RisQFLan is a multi-platform applicatioƒn that runs on Linux and Mac machines.
 
 # Installation
 RisQFLan does not require any installation process, apart for a working installation of **Java 11**, the latest LTS version, 
@@ -28,9 +28,19 @@ Download and decompress the correct version of RisQFLan:
 
 ## In case of problems at startup due to missing/wrong JVM
 If you have multiple versions of Java installed in your machine, you might experience startup problems. In this case, you should tell RisQFLan  which version to use.
-Open RisQFLan.ini and add<br/>
+These are two examples using Ubuntu or Mac OSx machines.
+- NOTE: These are example paths, you might have a slightly different path in your machine
+
+Open RisQFLan.ini and add<br/>:
+
+__if using Ubuntu__
 `  -vm`<br/>
 `  /usr/lib/jvm/java-11-openjdk-amd64/bin/java`<br/>
+
+__if using Mac OSx__
+`  -vm`<br/>
+`  /Library/Java/JavaVirtualMachines/jdk-11.0.14.jdk/Contents/Home/bin/java`<br/>
+
 1. This should be given in two lines, without preceding spaces. If you write '-vm path' in the same line, or if you have spaces before -vm, the option might be ignored
 2. The above path is given for a given ubuntu installation. Check if it is correct for your machine.
 
