@@ -31,13 +31,12 @@ If you have multiple versions of Java installed in your machine, you might exper
 These are two examples using Ubuntu or Mac OSx machines.
 - NOTE: These are example paths, you might have a slightly different path in your machine
 
-Open RisQFLan.ini and add<br/>:
-
-__if using Ubuntu__
+Open RisQFLan.ini and add:<br/>
+__if using Ubuntu__<br/>
 `  -vm`<br/>
 `  /usr/lib/jvm/java-11-openjdk-amd64/bin/java`<br/>
 
-__if using Mac OSx__
+__if using Mac OSx__<br/>
 `  -vm`<br/>
 `  /Library/Java/JavaVirtualMachines/jdk-11.0.14.jdk/Contents/Home/bin/java`<br/>
 
