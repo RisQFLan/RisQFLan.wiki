@@ -11,8 +11,8 @@ RisQFLan does not require any installation process, apart for a working installa
 
 # Download RisQFLan
 Download and decompress the correct version of RisQFLan:
-  * RisQFLan for [MAC OSX machines](https://drive.google.com/u/2/uc?id=1H6PwcN2cn9MwGT4vRZh3ByW3vVgoIKSv&export=download)
-  * RisQFLan for [Ubuntu machines running Java 64 bit](https://drive.google.com/uc?id=1fEzQhk6WSvMKHBfzvj10ivn11Wk1kkCn&export=download)
+  * RisQFLan for [MAC OSX machines](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/EX4qji_4TOJKvJNjMFQWNBwBcYdiRgX9K_PP72q7zMaE7w?e=GzQmcb)
+  * RisQFLan for [Ubuntu machines running Java 64 bit](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/EavVICpok1RClNPyhVV9HJ0BEuElZYwkRreGSqOCRYu0jg?e=nMQNGi)
   * _Windows machines are not supported._
 
 
