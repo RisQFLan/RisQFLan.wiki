@@ -21,7 +21,7 @@ Download and decompress the correct version of RisQFLan:
 * **Run** the executable contained in the extracted folder
 * RisQFLan will propose a default workspace (i.e., a folder where all the created files will be stored). We suggest to do not use the default suggested folder, but rather selecting one which does not require any privileges to be accessed.
 * At first run users will be required to perform a simple extra installation step
-  * Download the required jar file by clicking on [multivestaRisQFLan.jar](http://bit.ly/mv_risqflan_jar)
+  * Download the required jar file by clicking on [multivestaRisQFLan.jar](http://bit.ly/mv_risqflan_jar) [aaa](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/EYgAoPjWgytLkyKLaDWXmoEBDRG_LqNh2v0NwWPbfGi5-A?e=I9vZFK)
   * Tell RisQFLan where to find the downloaded jar file by locating it via the "Browse" button
 
 # Troubleshooting
