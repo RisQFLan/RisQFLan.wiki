@@ -1,19 +1,22 @@
 RisQFLan is a multi-platform applicatioƒn that runs on Linux and Mac machines.
 
 # Installation
-RisQFLan does not require any installation process, apart for a working installation of **Java 11**, the latest LTS version, 
-- [Download Java 11 here](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
-- RisQFLan supports both Oracle JDK and OpenJDK. It has been tested on
-  - Oracle JDK: Mac Os Big Sur, Mac Os Catalina (previous versions of the tool)
+RisQFLan does not require any installation process, apart for a working installation of **Java 11**, the latest LTS version.
+
+The tool supports both Oracle JDK and OpenJDK. It has been tested on:
+  - Oracle JDK: 
+     - Mac Os Big Sur, Mac Os Catalina (previous versions of the tool)
+     - Windows 10 Pro
+     - Install it: [Download Java 11 here](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
   - OpenJDK: Ubuntu 20.10
-    - The correct version of Java can be installed on ubuntu running in a terminal:
-    - `sudo apt install openjdk-11-jre-headless`
+    - Install it: The correct version of Java can be installed on ubuntu running in a terminal: 
+      - `sudo apt install openjdk-11-jre-headless`
 
 # Download RisQFLan
 Download and decompress the correct version of RisQFLan:
   * RisQFLan for [MAC OSX machines](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/EX4qji_4TOJKvJNjMFQWNBwBcYdiRgX9K_PP72q7zMaE7w?e=GzQmcb)
-  * RisQFLan for [Ubuntu machines running Java 64 bit](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/EavVICpok1RClNPyhVV9HJ0BEuElZYwkRreGSqOCRYu0jg?e=nMQNGi)
-  * _Windows machines are not supported._
+  * RisQFLan for [Ubuntu machines running Java 64 bit](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/EavVICpok1RClNPyhVV9HJ0BI5xHwR6wH44ChRgzutLrag?e=h2pZOe)
+  * RisQFLan for [Windows machines](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/ESSZnPDr2N5EmWpVfjZoQuABiizUgbLQ_osQbZK5uWYlIA?e=Nmh7tF)
 
 
 # First run
@@ -21,7 +24,7 @@ Download and decompress the correct version of RisQFLan:
 * **Run** the executable contained in the extracted folder
 * RisQFLan will propose a default workspace (i.e., a folder where all the created files will be stored). We suggest to do not use the default suggested folder, but rather selecting one which does not require any privileges to be accessed.
 * At first run users will be required to perform a simple extra installation step
-  * Download the required jar file by clicking on [multivestaRisQFLan.jar](http://bit.ly/mv_risqflan_jar) [or here](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/EYgAoPjWgytLkyKLaDWXmoEBDRG_LqNh2v0NwWPbfGi5-A?e=I9vZFK)
+  * Download the required jar file by clicking on multivestaRisQFLan.jar ([the file is available here](https://github.com/RisQFLan/RisQFLan/raw/master/RisQFLan/distr/multivestaRisQFLan.jar))
   * Tell RisQFLan where to find the downloaded jar file by locating it via the "Browse" button
 
 # Troubleshooting
