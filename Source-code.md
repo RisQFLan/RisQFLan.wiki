@@ -1,4 +1,5 @@
 __THIS PAGE IS NOT UPDATED Please contact us if interested__
+- More updated instructions are available for another tool named QFLan [here](https://github.com/qflanTeam/QFLan/wiki/Source-code)
 
 RisQFLan is an open source software project. You can download its complete source code from this repository (follow the above link [Code](https://github.com/risqflan/RisQFLan), and navigate to folder RisQFLan).
 
