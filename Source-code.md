@@ -1,3 +1,5 @@
+__THIS PAGE IS NOT UPDATED Please contact us if interested__
+
 RisQFLan is an open source software project. You can download its complete source code from this repository (follow the above link [Code](https://github.com/risqflan/RisQFLan), and navigate to folder RisQFLan).
 
 In order to build the code it is necessary to:
